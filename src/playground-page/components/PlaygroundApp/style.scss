@@ -1,0 +1,11 @@
+.wp-interface-header__left svg + h1 {
+	margin-left: 10px;
+}
+
+.wp-interface-header__right {
+
+	.components-button:disabled,
+	.components-button[aria-disabled="true"] {
+		cursor: not-allowed;
+	}
+}
